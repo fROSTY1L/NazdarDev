@@ -1,0 +1,16 @@
+{
+    "features": {
+
+    },
+    "widgets": {
+        "header": {
+            "experience": "Опыт работы",
+            "blog": "Блог",
+            "publications": "Публикации",
+            "letsTalk": "Обсудить"
+        }
+    },
+    "shared": {
+        "errors": "Это поле обязательно"
+    }
+}

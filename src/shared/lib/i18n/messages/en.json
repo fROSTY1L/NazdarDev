@@ -1,0 +1,17 @@
+{
+    "features": {
+        
+    },
+    "widgets": {
+        "header": {
+            "experience": "Experience",
+            "blog": "Blog",
+            "publications": "Publications",
+            "letsTalk": "Let's Talk"
+        }
+    },
+    "shared": {
+        "errors": "obyazatelno"
+    }
+}
+
