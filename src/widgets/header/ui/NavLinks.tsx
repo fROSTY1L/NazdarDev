@@ -1,13 +1,6 @@
 import { Link } from "@/shared/lib/i18n";
-import { NAV_ITEMS } from "../model/constants";
-import { BookOpen, BriefcaseBusiness, Calendar, Newspaper } from "lucide-react";
+import { NAV_ICONS, NAV_ITEMS } from "../lib/constants";
 
-const NAV_ICONS = [
-  <BriefcaseBusiness key={"experience-icon"}/>,
-  <BookOpen key={"blog-icon"}/>,
-  <Newspaper key={"publications-icon"}/>,
-  <Calendar key={"letsTalk-icon"}/>
-]
 
 export const NavLinks = ({ t }: { t: (key: string) => string }) => (
       <>
