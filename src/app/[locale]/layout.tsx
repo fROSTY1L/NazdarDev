@@ -4,16 +4,13 @@ import '../globals.css';
 import { Manrope } from 'next/font/google'
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { Providers } from '../providers/providers';
+import GlobalBackground from '@/widgets/background/ui/GlobalBackground';
 
 const manrope = Manrope({
   subsets: ['latin', 'cyrillic'],
   variable: '--font-sans',
   weight: ['400', '500', '600', '700']
 })
-
-type Props = {
-  children: React.ReactNode;
-};
 
 export const metadata: Metadata = {
   title: 'NazdarDev',
@@ -44,6 +41,7 @@ export default async function RootLayout({
           messages={messages}
         >
           <Providers>
+            <GlobalBackground />
             {children}
           </Providers>
         </NextIntlClientProvider>

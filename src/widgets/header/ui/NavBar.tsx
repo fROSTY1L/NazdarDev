@@ -16,7 +16,7 @@ const NavBar = () => {
 
   return (
     <div className='flex flex-col gap-2'>
-      <div className='flex justify-between items-center px-6 py-2 border rounded-full'>
+      <div className='flex justify-between items-center px-6 py-2 rounded-full bg-background'>
         <Logo />
         <div className='hidden lg:flex'>
           <NavLinks t={t}/>
