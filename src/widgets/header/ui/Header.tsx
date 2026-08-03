@@ -2,12 +2,11 @@ import NavBar from "./NavBar"
 
 const Header = () => {
   return (
-    <div>
-      <div className="w-screen md:px-3 lg:w-250 pt-2 rounded-2xl">
+    <header className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-2 px-3">
+      <div className="w-full lg:w-250">
         <NavBar />
       </div>
-
-    </div>
+    </header>
   )
 }
 

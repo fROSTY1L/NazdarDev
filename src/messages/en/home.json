@@ -1,0 +1,13 @@
+{
+    "Home": {
+        "Banner": {
+            "title": "Hi, I'm",
+            "first-name": "Nazdar",
+            "status": "Available for new projects",
+            "description": "I'm a full-stack developer specialising in TypeScript, React, and Node.js, with a decade of experience helping startups and growing companies design, build, and ship outstanding products.",
+            "about-me": "I'm obsessed with structure, from well-indented code to pixel-perfect UI, so the software I ship stays as maintainable as it is beautiful, and teams can scale it without drama.",
+            "main-button": "Book a convo",
+            "secondary-button": "Read my thoughts"
+        }
+    }
+}

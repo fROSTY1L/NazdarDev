@@ -1,7 +1,9 @@
+import MainBanner from "./MainBanner"
+
 const HomePage = () => {
   return (
-    <div className="flex flex-column justify-center pt-6">
-        HomePage
+    <div className="pt-6 w-full md:px-3 lg:w-250">
+        <MainBanner />
     </div>
   )
 }

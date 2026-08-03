@@ -8,9 +8,14 @@ export default getRequestConfig(async ({ requestLocale }) => {
   if (!locale || !routing.locales.includes(locale as Locale)) {
     locale = routing.defaultLocale;
   }
+  const messages = {
+    ...(await import(`@/messages/${locale}/common.json`)).default,
+    ...(await import(`@/messages/${locale}/home.json`)).default,
+    ...(await import(`@/messages/${locale}/blog.json`)).default,
+  };
 
   return {
     locale,
-    messages: (await import(`@/messages/${locale}.json`)).default,
+    messages,
   };
 });

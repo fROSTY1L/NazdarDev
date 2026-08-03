@@ -42,10 +42,12 @@ export default async function RootLayout({
           messages={messages}
         >
           <Providers>
-            <div className='flex flex-col items-center'>
+            <div>
             <GlobalBackground />
             <Header />
-            {children}
+            <main className="flex flex-col items-center w-screen pt-25">
+              {children}
+            </main>
             </div>
           </Providers>
         </NextIntlClientProvider>
