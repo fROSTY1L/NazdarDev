@@ -1,10 +1,11 @@
 import { NextIntlClientProvider } from 'next-intl';
 import type { Metadata } from 'next';
-import '../globals.css';
+import '@/app/globals.css';
 import { Manrope } from 'next/font/google'
 import { getMessages, setRequestLocale } from 'next-intl/server';
-import { Providers } from '../providers/providers';
+import { Providers } from '@/app/providers';
 import GlobalBackground from '@/widgets/background/ui/GlobalBackground';
+import Header from '@/widgets/header';
 
 const manrope = Manrope({
   subsets: ['latin', 'cyrillic'],
@@ -41,8 +42,11 @@ export default async function RootLayout({
           messages={messages}
         >
           <Providers>
+            <div className='flex flex-col items-center'>
             <GlobalBackground />
+            <Header />
             {children}
+            </div>
           </Providers>
         </NextIntlClientProvider>
       </body>
