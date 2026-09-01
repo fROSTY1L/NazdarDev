@@ -7,15 +7,15 @@ import { useTranslations } from "next-intl"
 const MainBanner = () => {
   const t  = useTranslations("Home.Banner")
   return (
-    <div className="w-full px-3 pt-4">
+    <div className="">
       <div className="flex items-center gap-2"><LiveDot/> {t("status")}</div>
-      <h1 className="text-6xl font-bold py-4">
+      <h1 className="lg:text-6xl text-4xl font-bold py-4">
         {t("title")}{" "}
         <span className="text-accent-foreground">{t("first-name")}</span>.
       </h1>
       <div className="text-2xl">{t("description")}</div>
-      <div className="pt-4">{t("about-me")}</div>
-      <div className="flex gap-2 pt-4">
+      <div className="py-4">{t("about-me")}</div>
+      <div className="flex gap-2 pt-4 flex-wrap">
         <Button size="lgBanner">
           <a href='http://localhost:3000/blog'>
              {t("main-button")}
